@@ -9,7 +9,7 @@ I'm a computer science graduate from the University of Oregon and an independent
 
 ---
 
-### 🛠 Featured iOS Projects
+### 🛠 Featured iOS & macOS Projects
 
 <div>
   
@@ -34,6 +34,47 @@ A modern take on traditional chess. As if chess wasn't hard enough!
 - [Download on the App Store](https://apps.apple.com/us/app/hex-chess/id6743667749)
 </div>
 <br clear="all" />
+<div>
+
+<img alt="Prism Icon" width="192" align="right" src="assets/prism-icon.png" />
+
+#### 🌈 [Prism - Music Visualizer](https://github.com/SawyerChristensen/Prism)
+A native macOS music visualizer that turns whatever is playing on your Mac into real-time MilkDrop-style visuals.
+- **Tech:** Swift and SwiftUI. Captures system audio with Core Audio Process Taps and renders original `.milk` presets through the libprojectM C++ engine, bridged into Metal via ANGLE.
+- **Features:** Beat-synced album art layered over the visuals, and smart preset matching that picks a preset to fit each song's energy, mood and tempo. Also ships as a Music.app visualizer plug-in and a screen saver.
+- **Global Reach:** Localized into 22 languages.
+- [Download on the Mac App Store](https://apps.apple.com/us/app/prism-music-visualizer/id6798428433)
+</div>
+<br clear="all" />
+<div>
+
+<img alt="Politica Icon" width="192" align="left" src="https://github.com/user-attachments/assets/da45cd10-56a1-4a65-b4f6-281acd619029" />
+
+#### 🏛️ [Politica: Congress Tracker](https://github.com/SawyerChristensen/EagleEye)
+Follow the U.S. Congress: your reps, their votes, and who funds them.
+- **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs.
+- **Features:** A live bill feed and a map of every congressional district.
+- [Download on the App Store](https://apps.apple.com/us/app/politica-congress-tracker/id6786447664)
+</div>
+<br clear="all" />
+<div>
+
+<img alt="Pocket Poker Icon" width="192" align="right" src="assets/pocket-poker-icon.png" />
+
+#### ♠️ [Pocket Poker: Texas Hold'em](https://apps.apple.com/us/app/pocket-poker-texas-holdem/id6804515003)
+Texas Hold'em, Omaha and 7 Card Stud: quick online tables, private games with friends, or a hand dealt right into any group chat in Messages.
+- **Tech:** Swift and SwiftUI with an iMessage extension and Game Center, plus an online multiplayer backend on Cloudflare Workers and Durable Objects.
+- **Features:** Ten unlockable leagues, each with its own animated scene, plus built-in lessons and an AI trainer that coaches your play hand by hand.
+- **Global Reach:** Localized into 26 languages.
+- [Download on the App Store](https://apps.apple.com/us/app/pocket-poker-texas-holdem/id6804515003)
+</div>
+<br clear="all" />
+
+> 🔒 Pocket Poker's source code is kept private, so there's no repo to link. Here's a look at the app instead:
+
+<p align="center">
+  <img alt="Pocket Poker App Store screenshots" width="760" src="assets/pocket-poker-preview.png" />
+</p>
 
 ---
 

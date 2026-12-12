@@ -42,8 +42,8 @@ A turn-based multiplayer card game collection built specifically for iMessage.
 
 #### 🏛️ [Politica: Congress Tracker](https://github.com/SawyerChristensen/EagleEye)
 Follow the U.S. Congress: your reps, their votes, and who funds them.
-- **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs.
-- **Features:** A live bill feed and a map of every congressional district.
+- **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs. Representatives are found using a ZIP code or the phone's location, resolved on the device, so no user data is ever collected.
+- **Features:** Shows what your representatives vote on, with each rep's full voting history, the bills they sponsor and the PACs that fund them. A live feed of recent bills with clear summaries, and a map of every congressional district with demographic statistics and who represents it.
 - **Released:** August 2026
 - [Download on the App Store](https://apps.apple.com/us/app/politica-congress-tracker/id6786447664)
 </div>

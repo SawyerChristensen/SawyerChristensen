@@ -17,10 +17,9 @@ I'm a Berlin-based independent iOS developer and the founder of [Owl Orchard](ht
 
 #### ♟️ [Hexagonal Chess](https://github.com/SawyerChristensen/Chexx)
 A modern take on traditional chess. As if chess wasn't hard enough!
-- **Released:** April 2025
 - **Tech:** Built natively in Swift and SwiftUI for iPhone, iPad and Mac, with the rules and the computer opponent in their own Swift package. Online multiplayer runs on a backend on Cloudflare Workers, D1 and Durable Objects.
 - **Features:** Rated online games, a computer opponent from Easy to Brutal, a daily checkmate puzzle, and games with friends by invite link, Bluetooth, SharePlay or iMessage.
-- **Global Reach:** Fully localized into 34 languages, downloaded in 59 countries.
+- **Released:** April 2025
 - [Download on the App Store](https://apps.apple.com/us/app/hex-chess/id6743667749)
 </div>
 <br clear="all" />
@@ -30,9 +29,8 @@ A modern take on traditional chess. As if chess wasn't hard enough!
 
 #### 🃏 [Card Games for iMessage](https://github.com/SawyerChristensen/DeckedOut)
 A turn-based multiplayer card game collection built specifically for iMessage.
-- **Released:** January 2026
 - **Tech:** Swift, iMessage Extension Lifecycle management, custom state management.
-- **Localization & ASO:** Optimized for the international App Stores, downloaded in 78 countries.
+- **Released:** January 2026
 - [Download on the App Store](https://apps.apple.com/us/app/card-games-for-imessage/id6757935828)
   
 </div>
@@ -43,9 +41,9 @@ A turn-based multiplayer card game collection built specifically for iMessage.
 
 #### 🏛️ [Politica: Congress Tracker](https://github.com/SawyerChristensen/EagleEye)
 Follow the U.S. Congress: your reps, their votes, and who funds them.
-- **Released:** August 2026
 - **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs.
 - **Features:** A live bill feed and a map of every congressional district.
+- **Released:** August 2026
 - [Download on the App Store](https://apps.apple.com/us/app/politica-congress-tracker/id6786447664)
 </div>
 <br clear="all" />
@@ -55,10 +53,9 @@ Follow the U.S. Congress: your reps, their votes, and who funds them.
 
 #### 🌈 [Prism - Music Visualizer](https://github.com/SawyerChristensen/Prism)
 A native macOS music visualizer that turns whatever is playing on your Mac into real-time MilkDrop-style visuals.
-- **Released:** August 2026
 - **Tech:** Swift and SwiftUI. Captures system audio with Core Audio Process Taps and renders original `.milk` presets through the libprojectM C++ engine, bridged into Metal via ANGLE.
 - **Features:** Beat-synced album art layered over the visuals, and smart preset matching that picks a preset to fit each song's energy, mood and tempo. Also ships as a screen saver.
-- **Global Reach:** Localized into 22 languages.
+- **Released:** August 2026
 - [Download on the Mac App Store](https://apps.apple.com/us/app/prism-music-visualizer/id6798428433)
 </div>
 <br clear="all" />
@@ -68,10 +65,9 @@ A native macOS music visualizer that turns whatever is playing on your Mac into 
 
 #### ♠️ [Pocket Poker: Texas Hold'em](https://apps.apple.com/us/app/pocket-poker-texas-holdem/id6804515003)
 Texas Hold'em, Omaha and 7 Card Stud: quick online tables, private games with friends, or a hand dealt right into any group chat in Messages.
-- **Released:** November 2026
 - **Tech:** Swift and SwiftUI with an iMessage extension and Game Center, plus an online multiplayer backend on Cloudflare Workers and Durable Objects.
 - **Features:** Ten unlockable leagues, each with its own animated scene, plus built-in lessons, endless puzzles, and a hand review that points out your misplays.
-- **Global Reach:** Localized into 26 languages.
+- **Released:** November 2026
 - [Download on the App Store](https://apps.apple.com/us/app/pocket-poker-texas-holdem/id6804515003)
 </div>
 <br clear="all" />

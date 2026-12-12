@@ -1,6 +1,6 @@
 # Sawyer Christensen
 
-I'm a Berlin-based independent iOS developer and the founder of [Owl Orchard](https://owlorchard.com). I graduated from the University of Oregon with a degree in computer science. My professional background includes developing iOS apps, working as a Cybersecurity Analyst, and a Research Assistant at the University of Konstanz.
+I'm a Berlin-based independent iOS developer and the founder of [Owl Orchard](https://owlorchard.com). I graduated from the University of Oregon with a four-year bachelor's degree in computer science. My professional background includes developing iOS apps, working as a Cybersecurity Analyst, and a Research Assistant at the University of Konstanz.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/sawyerchristensen" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>

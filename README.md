@@ -29,7 +29,8 @@ A modern take on traditional chess. As if chess wasn't hard enough!
 
 #### 🃏 [Card Games for iMessage](https://github.com/SawyerChristensen/DeckedOut)
 A turn-based multiplayer card game collection built specifically for iMessage.
-- **Tech:** Swift, iMessage Extension Lifecycle management, custom state management.
+- **Tech:** Swift and SwiftUI on the Messages framework, with each game's state carried inside the messages themselves, so there are no accounts or server. StoreKit for card themes, which also unlock in Pocket Poker through a shared iCloud App Group.
+- **Features:** Gin Rummy, Crazy 8s (plus its Mau-Mau, Irish Switch and Pesten variants) and Golf, available one-on-one or in group chats. Collectible card backs and full deck themes, with VoiceOver and Voice Control support throughout.
 - **Released:** January 2026
 - [Download on the App Store](https://apps.apple.com/us/app/card-games-for-imessage/id6757935828)
   

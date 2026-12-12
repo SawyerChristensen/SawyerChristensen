@@ -55,7 +55,7 @@ Follow the U.S. Congress: your reps, their votes, and who funds them.
 #### 🌈 [Prism - Music Visualizer](https://github.com/SawyerChristensen/Prism)
 A native macOS music visualizer that turns whatever is playing on your Mac into real-time MilkDrop-style visuals.
 - **Tech:** Swift and SwiftUI. Captures system audio with Core Audio Process Taps and renders original `.milk` presets through the libprojectM C++ engine, bridged into Metal via ANGLE.
-- **Features:** Beat-synced album art layered over the visuals, and smart preset matching that picks a preset to fit each song's energy, mood and tempo. Also ships as a screen saver.
+- **Features:** Beat-synced album art layered over the visuals, and smart preset matching that picks a preset to fit each song's energy, mood, tempo, and more. Also ships as a custom screen saver.
 - **Released:** August 2026
 - [Download on the Mac App Store](https://apps.apple.com/us/app/prism-music-visualizer/id6798428433)
 </div>

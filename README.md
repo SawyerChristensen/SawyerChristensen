@@ -71,7 +71,7 @@ Texas Hold'em, Omaha and 7 Card Stud: quick online tables, private games with fr
 </div>
 <br clear="all" />
 
-> 🔒 Pocket Poker's source code is private, so there's no repo to link. Here's a look at the app instead:
+> 🔒 Pocket Poker's source code is kept private. Here's a preview of the app listing instead:
 
 <p align="center">
   <img alt="Pocket Poker App Store screenshots" width="760" src="assets/pocket-poker-preview.png" />

@@ -1,6 +1,6 @@
 # Sawyer Christensen
 
-I'm a computer science graduate from the University of Oregon and an independent iOS developer and founder of [Owl Orchard](https://owlorchard.com) based in Oregon. My professional background includes working as a Cybersecurity Analyst & a Research Assistant at the University of Konstanz.
+I'm an Oregon-based independent iOS developer and the founder of [Owl Orchard](https://owlorchard.com). I graduated from the University of Oregon with a degree in computer science. My professional background includes working as a Cybersecurity Analyst & a Research Assistant at the University of Konstanz.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/sawyerchristensen" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -12,8 +12,19 @@ I'm a computer science graduate from the University of Oregon and an independent
 ### 🛠 Featured iOS & macOS Projects
 
 <div>
+
+<img alt="Hex Chess Icon" width="192" align="right" src="https://github.com/user-attachments/assets/2de42a0b-71e7-4637-acd7-70aaf4782f75" />
+
+#### ♟️ [Hexagonal Chess](https://github.com/SawyerChristensen/Chexx)
+A modern take on traditional chess. As if chess wasn't hard enough!
+- **Tech:** Built natively using Swift and SpriteKit. Online multiplayer facilitated via a Firestore backend.
+- **Global Reach:** Fully localized into 18 languages, downloaded in 56 countries.
+- [Download on the App Store](https://apps.apple.com/us/app/hex-chess/id6743667749)
+</div>
+<br clear="all" />
+<div>
   
-<img alt="Card Games Icon" width="192" align="right" src="https://github.com/user-attachments/assets/6de3f8a7-fedf-42da-a814-64b3b0210c38" >
+<img alt="Card Games Icon" width="192" align="left" src="https://github.com/user-attachments/assets/6de3f8a7-fedf-42da-a814-64b3b0210c38" >
 
 #### 🃏 [Card Games for iMessage](https://github.com/SawyerChristensen/DeckedOut)
 A turn-based multiplayer card game collection built specifically for iMessage.
@@ -25,18 +36,18 @@ A turn-based multiplayer card game collection built specifically for iMessage.
 <br clear="all" />
 <div>
 
-<img alt="Hex Chess Icon" width="192" align="left" src="https://github.com/user-attachments/assets/2de42a0b-71e7-4637-acd7-70aaf4782f75" />
+<img alt="Politica Icon" width="192" align="right" src="https://github.com/user-attachments/assets/da45cd10-56a1-4a65-b4f6-281acd619029" />
 
-#### ♟️ [Hexagonal Chess](https://github.com/SawyerChristensen/Chexx)
-A modern take on traditional chess. As if chess wasn't hard enough!
-- **Tech:** Built natively using Swift and SpriteKit. Online multiplayer facilitated via a Firestore backend.
-- **Global Reach:** Fully localized into 18 languages, downloaded in 56 countries.
-- [Download on the App Store](https://apps.apple.com/us/app/hex-chess/id6743667749)
+#### 🏛️ [Politica: Congress Tracker](https://github.com/SawyerChristensen/EagleEye)
+Follow the U.S. Congress: your reps, their votes, and who funds them.
+- **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs.
+- **Features:** A live bill feed and a map of every congressional district.
+- [Download on the App Store](https://apps.apple.com/us/app/politica-congress-tracker/id6786447664)
 </div>
 <br clear="all" />
 <div>
 
-<img alt="Prism Icon" width="192" align="right" src="assets/prism-icon.png" />
+<img alt="Prism Icon" width="192" align="left" src="assets/prism-icon.png" />
 
 #### 🌈 [Prism - Music Visualizer](https://github.com/SawyerChristensen/Prism)
 A native macOS music visualizer that turns whatever is playing on your Mac into real-time MilkDrop-style visuals.
@@ -44,17 +55,6 @@ A native macOS music visualizer that turns whatever is playing on your Mac into 
 - **Features:** Beat-synced album art layered over the visuals, and smart preset matching that picks a preset to fit each song's energy, mood and tempo. Also ships as a Music.app visualizer plug-in and a screen saver.
 - **Global Reach:** Localized into 22 languages.
 - [Download on the Mac App Store](https://apps.apple.com/us/app/prism-music-visualizer/id6798428433)
-</div>
-<br clear="all" />
-<div>
-
-<img alt="Politica Icon" width="192" align="left" src="https://github.com/user-attachments/assets/da45cd10-56a1-4a65-b4f6-281acd619029" />
-
-#### 🏛️ [Politica: Congress Tracker](https://github.com/SawyerChristensen/EagleEye)
-Follow the U.S. Congress: your reps, their votes, and who funds them.
-- **Tech:** Swift, SwiftUI and MapKit, with live data from the Congress.gov, OpenFEC and Census APIs.
-- **Features:** A live bill feed and a map of every congressional district.
-- [Download on the App Store](https://apps.apple.com/us/app/politica-congress-tracker/id6786447664)
 </div>
 <br clear="all" />
 <div>

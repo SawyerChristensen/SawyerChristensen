@@ -3,7 +3,7 @@
 I'm a Berlin-based independent iOS developer and the founder of [Owl Orchard](https://owlorchard.com). I graduated from the University of Oregon with a four-year bachelor's degree in computer science. My professional background includes [developing iOS apps](https://apps.apple.com/us/developer/sawyer-christensen/id1803902058), working as a Cybersecurity Analyst, and a Research Assistant at the University of Konstanz.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/sawyerchristensen" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/sawyerchristensen" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMyAwaDE4YTMgMyAwIDAgMSAzIDN2MThhMyAzIDAgMCAxLTMgM0gzYTMgMyAwIDAgMS0zLTNWM2EzIDMgMCAwIDEgMy0zek0zLjQgNS41YTIuMSAyLjEgMCAxIDAgNC4yIDBhMi4xIDIuMSAwIDEgMC00LjIgMHpNMy43IDloMy42djExLjRIMy43ek05LjUgOWgzLjV2MS42Yy41LS45NSAxLjc1LTEuOSAzLjYtMS45IDMuOCAwIDQuNSAyLjUgNC41IDUuN3Y2aC0zLjZ2LTUuM2MwLTEuMyAwLTIuOS0xLjgtMi45cy0yLjEgMS40LTIuMSAyLjh2NS40SDkuNXoiLz48L3N2Zz4K" alt="LinkedIn"></a>&nbsp;
   <a href="https://apps.apple.com/us/developer/sawyer-christensen/id1803902058" target="_blank"><img src="https://img.shields.io/badge/-App_Store-0D96F2?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store"></a>
 </div>
 
@@ -84,9 +84,10 @@ Texas Hold'em, Omaha and 7 Card Stud: quick online tables, private games with fr
 ### 💻 Tech Stack & Skills
 
 <p align="left">
-  <img src="https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" alt="iOS" />
-  <img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white" alt="Xcode" />
+  <img src="https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />&nbsp;
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" alt="iOS" />&nbsp;
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />&nbsp;
+  <img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white" alt="Xcode" />&nbsp;
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 

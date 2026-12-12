@@ -18,7 +18,7 @@ I'm a Berlin-based independent iOS developer and the founder of [Owl Orchard](ht
 #### ♟️ [Hexagonal Chess](https://github.com/SawyerChristensen/Chexx)
 A modern take on traditional chess. As if chess wasn't hard enough!
 - **Tech:** Built natively in Swift and SwiftUI for iPhone, iPad and Mac, with the rules and the computer opponent in their own Swift package. Online multiplayer runs on a backend on Cloudflare Workers, D1 and Durable Objects.
-- **Features:** Rated online games, a computer opponent from Easy to Brutal, a daily checkmate puzzle, and games with friends by invite link, Bluetooth, SharePlay or iMessage.
+- **Features:** Rated online games, a computer opponent with four difficulties, a daily checkmate puzzle, and games with friends by invite link, Bluetooth, SharePlay or iMessage.
 - **Released:** April 2025
 - [Download on the App Store](https://apps.apple.com/us/app/hex-chess/id6743667749)
 </div>
